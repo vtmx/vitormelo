@@ -184,7 +184,7 @@
 
   /* nav */
   --nav-bg: var(--body-bg);
-  --nav-border-color: var(--body-fg)
+  --nav-border-color: var(--body-fg);
 
   /* menu */
   --menu-fg: var(--body-fg);
